@@ -1,0 +1,11 @@
+
+============================================================
+Source: Bernoulli(p = 0.100000)
+============================================================
+Original length: 131072 bits
+Theoretical entropy: 0.468996 bits/source bit
+Empirical entropy: 0.469474 bits/source bit (observed p = 0.100151)
+Polar block size: 64 bits
+Bits per source bit: 0.471069
+Decoded length: 131072 bits
+BIT STREAMS ARE IDENTICAL (131072 bits)
